@@ -5,20 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="816559e8-4a58-430d-9a13-0e033348eceb" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/HR Database Project/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/HR Database Project/run_all.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/HR Database Project/sql/01_database.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/HR Database Project/sql/02_sequence.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/HR Database Project/sql/03_tables.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/HR Database Project/sql/04_data.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/HR Database Project/sql/05_tests.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Sessionize clickstream with PySpark/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Sessionize clickstream with PySpark/data/clickstream.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Sessionize clickstream with PySpark/requirements" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Sessionize clickstream with PySpark/sessionization.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Store Database Project/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Store Database Project/store.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lesson_practise/pyspark_practise.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2-hafta_amaliy mashqlar/exercises.sql" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -27,7 +14,7 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="32" />
+    <option name="cachedIndexableFilesCount" value="45" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -111,6 +98,9 @@
       <workItem from="1794534101453" duration="90000" />
       <workItem from="1794534208836" duration="601000" />
       <workItem from="1794575348693" duration="1814000" />
+      <workItem from="1794672806372" duration="3000" />
+      <workItem from="1795178143994" duration="193000" />
+      <workItem from="1795272664560" duration="217000" />
     </task>
     <servers />
   </component>
