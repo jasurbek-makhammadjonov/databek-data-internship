@@ -5,7 +5,20 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="816559e8-4a58-430d-9a13-0e033348eceb" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/2-hafta_amaliy mashqlar/exercises.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Relation_ETL_data_quality/.env.example" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Relation_ETL_data_quality/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Relation_ETL_data_quality/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Relation_ETL_data_quality/docker-compose.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Relation_ETL_data_quality/etl/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Relation_ETL_data_quality/etl/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Relation_ETL_data_quality/etl/extract.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Relation_ETL_data_quality/etl/load.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Relation_ETL_data_quality/etl/salary.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Relation_ETL_data_quality/etl/text.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Relation_ETL_data_quality/etl/transform.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Relation_ETL_data_quality/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Relation_ETL_data_quality/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Relation_ETL_data_quality/sql/schema.sql" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -14,7 +27,7 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="45" />
+    <option name="cachedIndexableFilesCount" value="4408" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -54,32 +67,42 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.revenue_report.executor&quot;: &quot;Run&quot;,
-    &quot;Python.shop_queries.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.analyze.executor": "Run",
+    "Python.etl.executor": "Run",
+    "Python.load.executor": "Run",
+    "Python.revenue_report.executor": "Run",
+    "Python.shop_queries.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
-}</component>
+}]]></component>
+  <component name="RunManager">
+    <configuration name="queries.sql" type="DatabaseScript" editBeforeRun="true" nameIsGenerated="true">
+      <script-file value="$PROJECT_DIR$/Business_problems_analysis/queries.sql" />
+      <script-mode>FILE</script-mode>
+      <method v="2" />
+    </configuration>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-PY-262.10968.92" />
-        <option value="bundled-python-sdk-73a66231627c-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10968.92" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-PY-262.13037.18" />
+        <option value="bundled-python-sdk-f644669ce6d9-5c0e4880bfa8-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.13037.18" />
       </set>
     </attachedChunks>
   </component>
@@ -101,6 +124,9 @@
       <workItem from="1794672806372" duration="3000" />
       <workItem from="1795178143994" duration="193000" />
       <workItem from="1795272664560" duration="217000" />
+      <workItem from="1797658026470" duration="1038000" />
+      <workItem from="1797849173915" duration="1786000" />
+      <workItem from="1798343636911" duration="2112000" />
     </task>
     <servers />
   </component>
@@ -108,6 +134,9 @@
     <option name="version" value="3" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/databek_internship_tasks$etl.coverage" NAME="etl Coverage Results" MODIFIED="1797849308857" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ETL_foundation" />
+    <SUITE FILE_PATH="coverage/databek_internship_tasks$load.coverage" NAME="load Coverage Results" MODIFIED="1798344772634" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Relation_ETL_data_quality/etl" />
+    <SUITE FILE_PATH="coverage/databek_internship_tasks$analyze.coverage" NAME="analyze Coverage Results" MODIFIED="1797850921496" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Business_problems_analysis" />
     <SUITE FILE_PATH="coverage/databek_internship_tasks$revenue_report.coverage" NAME="revenue_report Coverage Results" MODIFIED="1793539221433" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Parse and aggregate order logs" />
     <SUITE FILE_PATH="coverage/databek_internship_tasks$shop_queries.coverage" NAME="shop_queries Coverage Results" MODIFIED="1793779785998" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Top customers and rolling revenue" />
   </component>
